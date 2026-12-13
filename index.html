@@ -194,8 +194,8 @@ const PUTKI_URL="https://script.google.com/macros/s/AKfycbzXKL8abPr58mJYhr96OJN3
 // Vanhaksi jäänyt välilehti (27.10.2026: aamulla avattu sivu ajoi vanhaa koodia) → tyhjä lomake ladataan uudelleen, kun välilehteen palataan yli 30 min jälkeen
 const LADATTU=Date.now();
 document.addEventListener("visibilitychange",()=>{ try{ if(document.visibilityState==="visible"&&Date.now()-LADATTU>30*60*1000&&!(state&&state.c&&state.c.company)) location.reload(); }catch(e){} });
-const MYYJAT = {"Ville Waara":"ville@aijagroup.fi", "Sulo Mäki":"sulo@aijagroup.fi"};
-const SENDER_DEFAULT = {company:"Äijä Group Oy", ytunnus:"3412426-3", contact:"Ville Waara", email:"ville@aijagroup.fi", phone:"", address:"Sysimiiluntie 15 B 4\n33870 Tampere", web:"aijagroup.fi", iban:""};
+const MYYJAT = {"Ville Waara":"ville@visuco.fi", "Sulo Mäki":"sulo@visuco.fi"};
+const SENDER_DEFAULT = {company:"Äijä Group Oy", ytunnus:"3412426-3", contact:"Ville Waara", email:"ville@visuco.fi", phone:"", address:"Sysimiiluntie 15 B 4\n33870 Tampere", web:"aijagroup.fi", iban:""};
 const BILLING = {
   kerralla:"Verkkosivu kertamaksulla, hosting 3 kk välein.",
   "50":"Verkkosivu kahdessa erässä (50 % / 50 %), hosting 3 kk välein.",
